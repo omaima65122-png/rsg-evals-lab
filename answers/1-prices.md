@@ -10,18 +10,18 @@
 
 | ID | ok or broken | Why |
 |---|---|---|
-| B01 |  | |
-| B02 |  | |
-| B03 |  | |
-| B04 |  | |
-| B05 |  | |
-| B06 |  | |
-| B07 |  | |
-| B08 |  | |
-| B09 |  | |
-| B10 |  | |
-| B11 |  | |
-| B12 |  | |
+| B01 |  | OK |
+| B02 |  | Broken |
+| B03 |  | Broken |
+| B04 |  | OK |
+| B05 |  | OK |
+| B06 |  | Broken |
+| B07 |  | Broken |
+| B08 |  | Broken |
+| B09 |  | Broken |
+| B10 |  | Broken |
+| B11 |  | Broken |
+| B12 |  | Broken |
 
 ### My booking rules
 > Make each criterion precise enough for a script. Say what you decided and why. Then ask: "Build my booking check and run it."
